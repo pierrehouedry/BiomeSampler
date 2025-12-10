@@ -1,31 +1,20 @@
-## Overview
+## BiomeSampler
 
-BiomeSampler is a Python package that provides a comprehensive set of functions and classes to perform synthetic data generation, clustering, residual estimation, and simulation experiments on datasets. The workflow utilizes concepts such as hierarchical clustering, the Bray-Curtis distance, and presence-absence sampling, and it generates synthetic samples based on given data. It also calculates residuals and evaluates the performance of the synthetic samples against the original dataset using various metrics. BiomeSampler is released under the MIT License. The datas for IBD are available in this repository.
+Implementation of the paper **"A conceptual framework for revealing rare bacterial species
+in the gut microbiome through guided data transformation:
+Beyond enterotypes"** (accepted to Methods in Ecology and Evolution). The package provides a comprehensive set of functions and classes to perform synthetic data generation, clustering, residual estimation, and simulation experiments on datasets. The datas for IBD are available in this repository.
+
+- Paper: [A conceptual framework for revealing rare bacterial species
+in the gut microbiome through guided data transformation](https://besjournals.onlinelibrary.wiley.com/doi/epdf/10.1111/2041-210x.70223)
+- If you build on this work, please cite the paper above.
 
 ## Installation
-You can install BiomeSampler using
 
 ```python
 git clone https://github.com/PierreHouedry/BiomeSampler.git
 cd BiomeSampler
 pip install -r requirements.txt`
 ``` 
-## Requirements
-
-The script requires the following libraries:
-
-- NumPy
-- Pandas
-- SciPy
-- scikit-learn
-- Pathlib
-- datetime
-
-Make sure to install these packages using:
-
-```sh
-pip install numpy pandas scipy scikit-learn
-```
 
 ## Usage
 
@@ -84,5 +73,10 @@ result_path = 'path/to/save/results'
 clr_transform = False  # Set to True to apply CLR transformation
 residuals = estimate_residuals(data_path, n_clusters, result_path, clr_transform)
 ```
+
+## License
+
+This project is licensed under the MIT License.
+
 
 
